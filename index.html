@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shun Lei Phyu, aspiring data analyst</title>
+<meta name="description" content="Aspiring data analyst in Canada. Dashboards, SQL and Python projects with clear answers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2300664f'/><path d='M8 23V15M16 23V9M24 23V18' stroke='white' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">Shun Lei Phyu</a>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="wrap hero" id="top">
+    <div class="intro">
+      <h1>Hi, I'm Shun Lei Phyu, an aspiring data analyst.</h1>
+      <p>I'm based in Canada and have a background in business development. I'm building my skills in dashboards, SQL and Python by answering practical questions with data.</p>
+      <p class="actions">
+        <a class="button" href="#projects">See my projects</a>
+        <a class="button plain" href="https://github.com/ShunLeiPhyu">Visit my GitHub</a>
+      </p>
+    </div>
+
+    <div class="asked">
+      <h2>Questions I've worked on</h2>
+      <ul>
+        <li><a href="#stock">Can machine learning predict tomorrow's stock price?</a></li>
+        <li><a href="#crashes">What do 600,000 crashes tell us about road safety?</a></li>
+        <li><a href="#beans">Can a computer tell seven types of beans apart?</a></li>
+        <li><a href="#airline">What makes flights late?</a></li>
+        <li><a href="#highway">Can a highway set its own speed limit?</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="wrap" id="projects">
+  <h2>Five questions, five answers</h2>
+  <p class="lead">These are group projects from my master's program. For each one, I say what we found and what I did.</p>
+
+  <article class="project" id="stock">
+    <div class="text">
+      <h3>Can machine learning predict tomorrow's stock price?</h3>
+      <p>Not better than a simple guess. Our best model was off by $4.73 on average. Guessing that tomorrow's price will be the same as today's was off by $4.73 too.</p>
+      <p class="part"><b>My part</b> I proposed the idea and worked with two teammates on every stage, from collecting data to the final presentation.</p>
+      <p class="tools">Python, SQL, Tableau</p>
+      <a href="https://github.com/ShunLeiPhyu/stock-price-prediction">See the stock project</a>
+    </div>
+    <a class="shot" href="https://github.com/ShunLeiPhyu/stock-price-prediction" tabindex="-1" aria-hidden="true"><img src="images/stock.png" width="1400" height="989" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="project" id="crashes">
+    <div class="text">
+      <h3>What do 600,000 crashes tell us about road safety?</h3>
+      <p>In New York City, driver distraction is the most common known cause, and crashes usually fall in winter. Our best model found 71% of fatal crashes, but most of its warnings were wrong, so it isn't ready for real use.</p>
+      <p class="part"><b>My part</b> I helped decide what to analyze and planned the steps. I used AI tools to help write, review and debug code.</p>
+      <p class="tools">Python, XGBoost, forecasting</p>
+      <a href="https://github.com/ShunLeiPhyu/nyc-traffic-collision-analysis">See the crash project</a>
+    </div>
+    <a class="shot" href="https://github.com/ShunLeiPhyu/nyc-traffic-collision-analysis" tabindex="-1" aria-hidden="true"><img src="images/crashes.png" width="1189" height="490" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="project" id="beans">
+    <div class="text">
+      <h3>Can a computer tell seven types of beans apart?</h3>
+      <p>Yes, 92% of the time, using only their size and shape. Two similar varieties, Sira and Dermason, caused many of the mistakes.</p>
+      <p class="part"><b>My part</b> I explored and cleaned the data, and created the training and test sets that the whole team used.</p>
+      <p class="tools">Python, scikit-learn</p>
+      <a href="https://github.com/ShunLeiPhyu/dry-bean-classification">See the bean project</a>
+    </div>
+    <a class="shot" href="https://github.com/ShunLeiPhyu/dry-bean-classification" tabindex="-1" aria-hidden="true"><img src="images/beans.png" width="1400" height="649" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="project" id="airline">
+    <div class="text">
+      <h3>What makes flights late?</h3>
+      <p>In this practice data, mostly weather and traffic. Delays averaged 92 minutes in snow and 28 minutes in clear weather. The data is made up for learning, so it doesn't describe real airlines.</p>
+      <p class="part"><b>My part</b> I helped create the charts, finalized the dashboards and helped write the report.</p>
+      <p class="tools">Tableau</p>
+      <a href="https://github.com/ShunLeiPhyu/Tableau/tree/main/airline-delays">See the flight project</a>
+    </div>
+    <a class="shot" href="https://github.com/ShunLeiPhyu/Tableau/tree/main/airline-delays" tabindex="-1" aria-hidden="true"><img src="images/airline.png" width="1400" height="1008" loading="lazy" alt=""></a>
+  </article>
+
+  <article class="project" id="highway">
+    <div class="text">
+      <h3>Can a highway set its own speed limit?</h3>
+      <p>In a test on a Seattle highway, our method matched the real signs 83% of the time. For Highway 401, it would suggest a limit below 100 km/h in about 55% of hours.</p>
+      <p class="part"><b>My part</b> I built the two-page Databricks dashboard, prepared its SQL queries with support from AI tools, and wrote the problem definition and objectives.</p>
+      <p class="tools">Databricks, SQL, PySpark</p>
+      <a href="https://github.com/ShunLeiPhyu/highway-dynamic-speed-limits">See the highway project</a>
+    </div>
+    <a class="shot" href="https://github.com/ShunLeiPhyu/highway-dynamic-speed-limits" tabindex="-1" aria-hidden="true"><img src="images/highway.png" width="1400" height="788" loading="lazy" alt=""></a>
+  </article>
+</section>
+
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills, and where to see them</h2>
+    <dl class="skills">
+      <div><dt>Power BI</dt><dd><a href="https://github.com/ShunLeiPhyu/Power-BI">Canadian unemployment before and after the pandemic, and a company financial report</a></dd></div>
+      <div><dt>Tableau</dt><dd><a href="https://github.com/ShunLeiPhyu/Tableau">COVID-19 in Canada, store sales, career tracks and flight delays</a></dd></div>
+      <div><dt>Databricks</dt><dd><a href="https://github.com/ShunLeiPhyu/highway-dynamic-speed-limits">Highway 401 dashboard</a></dd></div>
+      <div><dt>SQL</dt><dd><a href="https://github.com/ShunLeiPhyu/SQL">Creating tables, joins, grouping and subqueries in MySQL</a></dd></div>
+      <div><dt>Python</dt><dd><a href="https://github.com/ShunLeiPhyu/Python">Data cleaning, customer review analysis and prediction models</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap about" id="about">
+  <h2>About me</h2>
+  <div>
+    <p>I came to data from business development, so I like to start with the question: what does someone need to decide?</p>
+    <p>I'm studying for a Master of Data Analytics at the University of Niagara Falls Canada. I'm looking for my first role in data analytics or business intelligence.</p>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Have a question your data could answer?</h2>
+    <p class="actions">
+      <!-- ADD LINKEDIN HERE -->
+      <a class="button plain" href="https://github.com/ShunLeiPhyu">Find me on GitHub</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
